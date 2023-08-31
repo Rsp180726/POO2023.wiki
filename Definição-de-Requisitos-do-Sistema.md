@@ -55,8 +55,11 @@ classDiagram
   Produto "1" *-- "1" Fornecedor
   Produto "1" *-- "1" Cliente
   Venda "1" *-- "1" Cliente
+
   Venda "1" *-- "0..n" Produto
+
   Venda "1" *-- "1" Relatório
+
 Explicação das classes
 Produto: Representa um produto que está disponível para venda.
 
