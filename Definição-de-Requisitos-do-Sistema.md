@@ -22,9 +22,11 @@ Os principais casos de uso do sistema são:
 O diagrama de classes é uma representação visual da estrutura de um sistema de software. Ele ilustra as classes de objetos que compõem o sistema, os relacionamentos entre essas classes e os atributos e métodos de cada classe.
 
 O diagrama de classes a seguir ilustra as classes de objetos que são utilizadas por um sistema de gerenciamento de vendas de hardware.
+
 classDiagram
 
   class Produto {
+
     - nome: String
 
     - descricao: String
@@ -34,8 +36,7 @@ classDiagram
     - preco: Double
 
     - categoria: String
-
-   }
+}
 
   class Fornecedor {
 
