@@ -73,6 +73,7 @@ classDiagram
     - produtos: List<Produto>
 
     - valorTotal: Double
+
 }
 
   class Relatório {
