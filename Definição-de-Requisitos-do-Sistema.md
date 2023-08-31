@@ -23,37 +23,67 @@ O diagrama de classes é uma representação visual da estrutura de um sistema d
 
 O diagrama de classes a seguir ilustra as classes de objetos que são utilizadas por um sistema de gerenciamento de vendas de hardware.
 classDiagram
+
   class Produto {
     - nome: String
+
     - descricao: String
+
     - codigo: String
+
     - preco: Double
+
     - categoria: String
+
    }
+
   class Fornecedor {
+
     - nome: String
+
     - contato: String
+
     - endereco: String
+
     - cnpj: String
+
   }
+
   class Cliente {
+
     - nome: String
+
     - contato: String
+
     - endereco: String
+
     - cpf: String
+
   }
+
   class Venda {
+
     - data: LocalDate
+
     - cliente: Cliente
+
     - produtos: List<Produto>
+
     - valorTotal: Double
+
   }
   class Relatório {
+
     - tipo: String
+
     - dados: List<Any>
+
   }
+
   Produto "1" *-- "1" Fornecedor
+
   Produto "1" *-- "1" Cliente
+
   Venda "1" *-- "1" Cliente
 
   Venda "1" *-- "0..n" Produto
@@ -83,7 +113,7 @@ Uma venda contém vários produtos.
 
 Uma venda gera um relatório.
 
-##Diagrama de Atividades
+## Diagrama de Atividades
 
 Este diagrama é semelhante a um fluxograma e é usado para representar o fluxo de atividades ou operações em um sistema. Ele pode mostrar a sequência de atividades, decisões, início e fim de um processo, e como as atividades se inter-relacionam. É útil para representar o fluxo de trabalho ou o processo de negócios.
 
