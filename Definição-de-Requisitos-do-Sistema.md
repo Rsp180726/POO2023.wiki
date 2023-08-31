@@ -1,10 +1,12 @@
-##Lista de Requisitos
+#Lista de Requisitos
+
 Este é um documento que enumera todos os requisitos do sistema. Para que o projeto seja considerado concluído, todos esses requisitos devem ser atendidos. No contexto do nosso sistema, alguns requisitos poderiam incluir:
 - Permitir que o usuário cadastre produtos.
 - Fornecer uma interface para gerenciar o estoque.
 - Facilitar o processo de vendas, incluindo a emissão de notas fiscais.
 - Gerenciar informações de fornecedores e clientes.
-##Diagrama de Casos de Uso
+
+#Diagrama de Casos de Uso
 O diagrama de casos de uso ilustra as interações entre os usuários do sistema e o próprio sistema. Os principais atores do sistema são:
 Usuários, vendedores, fornecedores. Por exemplo, um caso de uso para nosso sistema poderia ser: "O usuário registrou uma venda".
 Os principais casos de uso do sistema são:
@@ -15,7 +17,8 @@ Os principais casos de uso do sistema são:
     - Cadastro e gerenciamento de clientes.
     - Relatórios.
 
-##Diagrama de Classes
+#Diagrama de Classes
+
 O diagrama de classes é uma representação visual da estrutura de um sistema de software. Ele ilustra as classes de objetos que compõem o sistema, os relacionamentos entre essas classes e os atributos e métodos de cada classe.
 
 O diagrama de classes a seguir ilustra as classes de objetos que são utilizadas por um sistema de gerenciamento de vendas de hardware.
