@@ -23,9 +23,6 @@ O diagrama de classes é uma representação visual da estrutura de um sistema d
 
 O diagrama de classes a seguir ilustra as classes de objetos que são utilizadas por um sistema de gerenciamento de vendas de hardware.
 
-classDiagram
-
-
 
   class Produto 
 
@@ -118,7 +115,7 @@ Uma venda gera um relatório.
 
 ## Diagrama de Atividades
 
-Este diagrama é semelhante a um fluxograma e é usado para representar o fluxo de atividades ou operações em um sistema. Ele pode mostrar a sequência de atividades, decisões, início e fim de um processo, e como as atividades se inter-relacionam. É útil para representar o fluxo de trabalho ou o processo de negócios.
+Este diagrama é usado para representar o fluxo de atividades de um sistema. Ele pode mostrar a sequência de atividades, decisões, início e fim de um processo, e como as atividades se inter-relacionam. É útil para representar o fluxo de trabalho ou o processo de negócios.
 
 ## Diagrama de Sequência
 Este diagrama mostra a interação entre objetos em uma sequência temporal. Ele representa como os objetos se comunicam e em que ordem. É útil para visualizar o fluxo de mensagens e a ordem das operações em cenários específicos.
@@ -126,9 +123,6 @@ Este diagrama mostra a interação entre objetos em uma sequência temporal. Ele
 ## Diagrama de Comunicação 
 
 Este diagrama também mostra a interação entre objetos, mas se concentra mais nas relações e links entre os objetos do que na sequência temporal das mensagens.
-
-## Diagrama de Estados
-Representa os estados de um objeto e as transições entre esses estados. É útil para modelar o ciclo de vida de um objeto.
 
 ## Diagrama de Componentes
 Mostra a organização e as dependências entre componentes em um sistema. Pode ser usado para representar o fluxo de dados entre componentes, especialmente em sistemas orientados a serviços ou arquiteturas baseadas em microserviços.
