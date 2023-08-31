@@ -1,4 +1,4 @@
-#Lista de Requisitos
+## Lista de Requisitos
 
 Este é um documento que enumera todos os requisitos do sistema. Para que o projeto seja considerado concluído, todos esses requisitos devem ser atendidos. No contexto do nosso sistema, alguns requisitos poderiam incluir:
 - Permitir que o usuário cadastre produtos.
@@ -6,7 +6,7 @@ Este é um documento que enumera todos os requisitos do sistema. Para que o proj
 - Facilitar o processo de vendas, incluindo a emissão de notas fiscais.
 - Gerenciar informações de fornecedores e clientes.
 
-#Diagrama de Casos de Uso
+## Diagrama de Casos de Uso
 O diagrama de casos de uso ilustra as interações entre os usuários do sistema e o próprio sistema. Os principais atores do sistema são:
 Usuários, vendedores, fornecedores. Por exemplo, um caso de uso para nosso sistema poderia ser: "O usuário registrou uma venda".
 Os principais casos de uso do sistema são:
@@ -17,7 +17,7 @@ Os principais casos de uso do sistema são:
     - Cadastro e gerenciamento de clientes.
     - Relatórios.
 
-#Diagrama de Classes
+## Diagrama de Classes
 
 O diagrama de classes é uma representação visual da estrutura de um sistema de software. Ele ilustra as classes de objetos que compõem o sistema, os relacionamentos entre essas classes e os atributos e métodos de cada classe.
 
@@ -84,14 +84,15 @@ Uma venda gera um relatório.
 
 Este diagrama é semelhante a um fluxograma e é usado para representar o fluxo de atividades ou operações em um sistema. Ele pode mostrar a sequência de atividades, decisões, início e fim de um processo, e como as atividades se inter-relacionam. É útil para representar o fluxo de trabalho ou o processo de negócios.
 
-##Diagrama de Sequência
+## Diagrama de Sequência
 Este diagrama mostra a interação entre objetos em uma sequência temporal. Ele representa como os objetos se comunicam e em que ordem. É útil para visualizar o fluxo de mensagens e a ordem das operações em cenários específicos.
 
-##Diagrama de Comunicação (anteriormente conhecido como Diagrama de Colaboração)
+## Diagrama de Comunicação 
+
 Este diagrama também mostra a interação entre objetos, mas se concentra mais nas relações e links entre os objetos do que na sequência temporal das mensagens.
 
-##Diagrama de Estados
+## Diagrama de Estados
 Representa os estados de um objeto e as transições entre esses estados. É útil para modelar o ciclo de vida de um objeto.
 
-##Diagrama de Componentes
+## Diagrama de Componentes
 Mostra a organização e as dependências entre componentes em um sistema. Pode ser usado para representar o fluxo de dados entre componentes, especialmente em sistemas orientados a serviços ou arquiteturas baseadas em microserviços.
