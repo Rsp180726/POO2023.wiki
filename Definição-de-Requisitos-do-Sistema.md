@@ -72,9 +72,8 @@ classDiagram
 
     - produtos: List<Produto>
 
-    - valorTotal: Double
+    - valorTotal: Double}
 
-  }
   class Relatório {
 
     - tipo: String
