@@ -80,8 +80,7 @@ O sistema proposto visa otimizar o processo de vendas e gerenciamento de estoque
      O sistema deve ser compatível com diferentes plataformas e dispositivos.
 
 ## 3.5 Manutenibilidade
-
-     O sistema deve ser fácil de manter e atualizar.
+O sistema deve ser fácil de manter e atualizar.
 
 ## 4. Conclusão
 
