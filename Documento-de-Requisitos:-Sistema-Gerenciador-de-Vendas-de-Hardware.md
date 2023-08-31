@@ -10,13 +10,13 @@ O sistema proposto visa otimizar o processo de vendas e gerenciamento de estoque
 ## 2.1 Cadastro de produtos
 O sistema deve permitir que os usuários cadastrem novos produtos, incluindo:
 
-*A adição e exclusão de peças.
+* A adição e exclusão de peças.
 
-*Deve permitir a categorização de peças por tipo, marca, preço.
+* Deve permitir a categorização de peças por tipo, marca, preço.
 
-*Deve permitir a descrições detalhada para cada peça de Hardware.
+* Deve permitir a descrições detalhada para cada peça de Hardware.
 
-*Deve permitir a definição de preços e descontos para cada peça.
+* Deve permitir a definição de preços e descontos para cada peça.
 
 ##  2.2 Controle de estoque
  O sistema deve permitir que os usuários rastreiem o estoque de produtos, incluindo:
@@ -68,7 +68,7 @@ O sistema deve ser seguro e proteger os dados dos usuários.
 O sistema deve ser fácil de usar e navegar.
 
 ## 3.4 Portabilidade
- O sistema deve ser compatível com diferentes plataformas e dispositivos.
+O sistema deve ser compatível com diferentes plataformas e dispositivos.
 
 ## 3.5 Manutenibilidade
 O sistema deve ser fácil de manter e atualizar.
