@@ -27,7 +27,7 @@ classDiagram
 
 
 
-  class Produto {
+  class Produto 
 
     - nome: String
 
@@ -38,9 +38,9 @@ classDiagram
     - preco: Double
 
     - categoria: String
-}
 
-  class Fornecedor {
+
+  class Fornecedor 
 
     - nome: String
 
@@ -50,9 +50,9 @@ classDiagram
 
     - cnpj: String
 
-  }
+  
 
-  class Cliente {
+  class Cliente 
 
     - nome: String
 
@@ -62,9 +62,9 @@ classDiagram
 
     - cpf: String
 
-  }
+ 
 
-  class Venda {
+  class Venda 
 
     - data: LocalDate
 
@@ -74,14 +74,14 @@ classDiagram
 
     - valorTotal: Double
 
-}
 
-  class Relatório {
+
+  class Relatório 
 
     - tipo: String
 
     - dados: List<Any>
- }
+ 
 
   Produto "1" *-- "1" Fornecedor
 
