@@ -72,15 +72,15 @@ classDiagram
 
     - produtos: List<Produto>
 
-    - valorTotal: Double}
+    - valorTotal: Double
+}
 
   class Relatório {
 
     - tipo: String
 
     - dados: List<Any>
-
-  }
+ }
 
   Produto "1" *-- "1" Fornecedor
 
