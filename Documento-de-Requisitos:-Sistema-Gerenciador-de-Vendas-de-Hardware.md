@@ -41,16 +41,16 @@ O sistema deve permitir que os usuários realizem vendas de produtos, incluindo:
 ## 2.4 Cadastro e gerenciamento de clientes e fornecedores
 O sistema deve permitir que os usuários cadastrem e gerenciem clientes, incluindo:
 
-  * Nome, Contato, Endereço, CPF.
+* Nome, Contato, Endereço, CPF.
 
-  * O sistema deve permitir a inclusão, edição e exclusão de fornecedores e clientes.
+* O sistema deve permitir a inclusão, edição e exclusão de fornecedores e clientes.
 
-O sistema deve permitir o registro de pedidos de compra para fornecedores.
+* O sistema deve permitir o registro de pedidos de compra para fornecedores.
 
-O sistema deve fornecer um histórico de compras por fornecedor.
+* O sistema deve fornecer um histórico de compras por fornecedor.
   
  ## 2.5 Relatórios e Análises
-O sistema deve gerar relatórios de vendas, incluindo:
+* O sistema deve gerar relatórios de vendas, incluindo:
 
 * Relatórios de vendas por período, vendedor ou categoria.
 
@@ -59,19 +59,19 @@ O sistema deve gerar relatórios de vendas, incluindo:
 ## 3. Requisitos Não Funcionais
 
 ## 3.1  Desempenho
-O sistema deve ser capaz de processar transações de forma rápida e eficiente.
+* O sistema deve ser capaz de processar transações de forma rápida e eficiente.
 
 ## 3.2 Segurança
-O sistema deve ser seguro e proteger os dados dos usuários.
+* O sistema deve ser seguro e proteger os dados dos usuários.
 
 ## 3.3 Usabilidade
-O sistema deve ser fácil de usar e navegar.
+* O sistema deve ser fácil de usar e navegar.
 
 ## 3.4 Portabilidade
-O sistema deve ser compatível com diferentes plataformas e dispositivos.
+* O sistema deve ser compatível com diferentes plataformas e dispositivos.
 
 ## 3.5 Manutenibilidade
-O sistema deve ser fácil de manter e atualizar.
+* O sistema deve ser fácil de manter e atualizar.
 
 ## 4. Conclusão
 
