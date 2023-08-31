@@ -63,27 +63,27 @@ O sistema proposto visa otimizar o processo de vendas e gerenciamento de estoque
 
 ## 3. Requisitos Não Funcionais
 
-3.1  Desempenho
+## 3.1  Desempenho
 
      O sistema deve ser capaz de processar transações de forma rápida e eficiente.
 
-3.2 Segurança
+## 3.2 Segurança
 
     O sistema deve ser seguro e proteger os dados dos usuários.
 
-3.3 Usabilidade
+## 3.3 Usabilidade
 
      O sistema deve ser fácil de usar e navegar.
 
-3.4 Portabilidade
+## 3.4 Portabilidade
 
      O sistema deve ser compatível com diferentes plataformas e dispositivos.
 
-3.5 Manutenibilidade
+## 3.5 Manutenibilidade
 
      O sistema deve ser fácil de manter e atualizar.
 
-4. Conclusão
+## 4. Conclusão
 
 A lista de requisitos apresentada neste documento fornece uma base sólida para o desenvolvimento de um sistema de gerenciamento de vendas de hardware eficaz. Os requisitos funcionais definem as funcionalidades específicas que o sistema deve ter, enquanto os requisitos não funcionais definem as qualidades que o sistema deve ter.
 
