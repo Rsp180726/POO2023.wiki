@@ -67,10 +67,7 @@ O sistema deve permitir que os usuários cadastrem e gerenciem clientes, incluin
 ## 3.3 Usabilidade
 * O sistema deve ser fácil de usar e navegar.
 
-## 3.4 Portabilidade
-* O sistema deve ser compatível com diferentes plataformas e dispositivos.
-
-## 3.5 Manutenibilidade
+## 3.4 Manutenibilidade
 * O sistema deve ser fácil de manter e atualizar.
 
 ## 4. Conclusão
