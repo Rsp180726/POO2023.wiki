@@ -26,7 +26,7 @@ O diagrama de classes a seguir ilustra as classes de objetos que são utilizadas
 
   class Produto 
 
-    * nome: String
+    - nome: String
 
     - descricao: String
 
